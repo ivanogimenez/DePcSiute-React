@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Registro</title>
+</head>
+<body>
+    <h1>Formulario de registro</h1>
+    <form action="procesar.php" method ="post">
+        <label for="nombre" placeholder="Nombre">Nombre:</label><br>
+        <input type="text" id="nombre" name="nombre" placeholder="" required><br>
+        <br>
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br>
+        <br>
+        <label for="password">Contraseña:</label>
+        <input type="password" id="password" name="password" maxlength="6" minlenght="12" required><br>
+        <br>
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>

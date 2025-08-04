@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de registro</title>
+</head>
+<body>
+    <h1>Formulario de registro</h1>
+    <form action="">
+        <!-- Nombre usuario -->
+         <div>
+            <label for="username">Escribe el Nombre de Usuario:</label>
+            <input type="text" id="username">
+         </div>
+                 <!-- Contraseña -->
+         <div>
+            <label for="password">Escribe la Contraseña</label>
+            <input type="password" id="password" required minlength="8" maxlength="12">
+            <button type="button">Mostrar</button>
+         </div>
+
+         <div>
+            <label for="region">Selecciona una region: </label>
+            <select name="" id="region">
+                <option value="SA">Sudamerica</option>
+                <option value="NA" disabled>Norteamerica</option>
+                <option value="EE">Europa este</option>
+                <option value="AE" selected>Asia este</option>
+            </select>
+         </div>
+
+         <div>
+            <label for="welcome_message">Escribe un mnensaje de bienvenida</label>
+            <textarea name="welcome_message" id="welcome_message" rows="6" cols="30"  required maxlength="100" placeholder="Hola que tal"></textarea>
+         </div>
+         <!-- Boton de enviar, cuando un boton esta dentro de un form el navegador por defecto interpretara que es un boton de enviar -->
+          <button type="submit">Enviar</button>
+         
+
+
+    </form>
+</body>
+</html>
